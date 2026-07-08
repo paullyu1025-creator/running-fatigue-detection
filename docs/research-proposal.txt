@@ -1,0 +1,38 @@
+Title: Detecting Fatigue-Related Posture Deviations in Distance Runners Using Wearable Physical Sensors
+
+Motivation and Introduction: I chose to do this running-related project for two reasons. First, I am a distance runner myself, and I am always interested in interdisciplinary research between the sport that is a great part of my life and the technology I am learning. Secondly, I want to build on one of my past projects and adopt a more innovative approach. Last year, I completed a pacing bot project, which includes a running-form analysis functionality based on the MediaPipe estimation model that extracts body joints using computer vision. I wanted to improve on that project by focusing on posture change caused by fatigue during distance runs. I realized from my previous project that the standard running posture varies for different people depending on individual body shapes, structures, and skeletons. However, fatigue is uniform and happens to everyone under high tension. Therefore, I developed the idea of fatigue detection using physical sensors that are easy to monitor running forms during daily runs. 
+
+Problem Statement: Can wearable sensors, including accelerometers and gyroscopes, collect running-motion data that infers posture-related gait patterns, and compare them to individual low-fatigue baselines to provide useful training feedback about fatigue-related deviations?
+
+Existing Work: As mentioned before, my pacing bot project includes a running form analysis function. Specifically, it compares the video footage the camera captures on the pacing bot and compares it with predefined thresholds to identify key form problems. However, the main limitation of that program is that a fixed ideal form may not apply to all runners with varying body shapes and habits. In this project, I will change from using fixed thresholds to comparing everyone with their own gait baseline and detecting sustained changes from that baseline that may indicate fatigue. 
+
+Proposed Research: First, I will review more related research and studies on running posture detection using physical sensors to finalize what sensors I am using in this project. Next, I will determine where to place those sensors on the runner’s body. I will then find and review existing datasets online that provide signals from these sensors when monitoring running movement. I will find or develop a data-processing pipeline for the raw data and identify gait patterns including cadence, trunk movement, stride length, and body symmetry, etc. Meanwhile, I will purchase the finalized sensors and try to collect running data myself. After collecting the raw data, I will try to filter it through the pipeline and try to find the gait pattern from it. If I manage to collect the data myself, further research will include defining a baseline of low-fatigue running and testing it to identify gait deviations.
+
+Validation Plan: During the analysis and study of the online datasets, managing to infer a running gait pattern and finding key features such as cadence, stride length, and symmetry from the filtered, clean data would be considered successful. For the collection of data on my own, it would be considered successful to convert the raw data I collected into useful signals that can be run on the software program that analyzes the gait patterns. 
+
+Citations / References: 
+
+Datasets
+
+Chereshnev, R., & Kertesz-Farkas, A. (2017). HuGaDB: Humann from wearable inertial sensor networks [Preprint]. arXiv. https://doi.org/10.48550/arXiv.1705.08506
+
+Grouvel, G., Carcreff, L., Moissenet, F., & Armand, S. (2023). A dataset of asymptomatic human gait and movements obtained from markers, IMUs, insoles and force plates. Scientific Data, 10, Article 180. https://doi.org/10.1038/s41597-023-02077-3
+
+Helwig, N. E., & Hsiao-Wecksler, E. (2016). Multivariate gait data [Data set]. UCI Machine Learning Repository. https://doi.org/10.24432/C5861T
+
+Ziya. (2025). Multimodal athlete performance sensor dataset [Data set]. Kaggle. https://www.kaggle.com/datasets/ziya07/multimodal-athlete-performance-sensor-dataset
+
+Related Research
+
+Dion, G., Tessier-Poirier, A., Chiasson-Poirier, L., Morissette, J.-F., Brassard, G., Haman, A., Turcot, K., & Sylvestre, J. (2024). In-sensor human gait analysis with machine learning in a wearable microfabricated accelerometer. Communications Engineering, 3, Article 48. https://doi.org/10.1038/s44172-024-00193-5
+
+Mason, R., Pearson, L. T., Barry, G., Young, F., Lennon, O., Godfrey, A., & Stuart, S. (2023). Wearables for running gait analysis: A systematic review. Sports Medicine, 53(1), 241–268. https://doi.org/10.1007/s40279-022-01760-6
+
+Patoz, A., Lussiana, T., Breine, B., Gindre, C., & Malatesta, D. (2022). A single sacral-mounted inertial measurement unit to estimate peak vertical ground reaction force, contact time, and flight time in running. Sensors, 22(3), Article 784. https://doi.org/10.3390/s22030784
+
+Simoni, L., Scarton, A., Macchi, C., Gori, F., Pasquini, G., & Pogliaghi, S. (2021). Quantitative and qualitative running gait analysis through an innovative video-based approach. Sensors, 21(9), Article 2977. https://doi.org/10.3390/s21092977
+
+Takeichi, K., Ichikawa, M., Shinayama, R., & Tagawa, T. (2018). A mobile application for running form analysis based on pose estimation technique. In 2018 IEEE International Conference on Multimedia and Expo Workshops (ICMEW) (pp. 1–4). IEEE. https://doi.org/10.1109/ICMEW.2018.8551559
+
+Weart, A. N., Brown, L. C., Florkiewicz, E. M., Freisinger, G. M., East, K. H., Reilly, N., Song, J., & Goss, D. L. (2025). Using wearable sensor technology to analyze running technique and prospective running-related injuries during United States military cadet basic training. Orthopaedic Journal of Sports Medicine, 13(2), Article 23259671241309273. https://doi.org/10.1177/23259671241309273
+
